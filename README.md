@@ -1,11 +1,63 @@
+# Smart Attendance System
 
-  # Smart Attendance Frontend
+A **face recognition-based attendance system** that automates the process of recording and managing student attendance. The system uses computer vision to identify individuals and record their attendance digitally.
 
-  This is a code bundle for Smart Attendance Frontend. The original project is available at https://www.figma.com/design/ne5tHx6unZf6f3rnVAgKMW/Smart-Attendance-Frontend.
+## Features
 
-  ## Running the code
+* Face-based attendance marking
+* Automated attendance recording
+* Student data management
+* Digital attendance records
+* Simple and user-friendly interface
 
-  Run `npm i` to install the dependencies.
+## Tech Stack
 
-  Run `npm run dev` to start the development server.
-  
+| Technology     | Purpose                |
+| -------------- | ---------------------- |
+| React          | Frontend               |
+| Node.js        | Backend                |
+| Express.js     | API development        |
+| MongoDB        | Database               |
+| Face Detection | Attendance recognition |
+| Vite           | Frontend development   |
+
+## How It Works
+
+```text
+Camera / Image
+      ↓
+Face Detection
+      ↓
+Face Recognition
+      ↓
+Student Identification
+      ↓
+Attendance Recorded
+      ↓
+MongoDB
+```
+
+## Project Structure
+
+```text
+Smart-Attendance/
+├── frontend/
+├── backend/
+├── models/
+├── routes/
+├── controllers/
+├── package.json
+└── README.md
+```
+
+## Future Improvements
+
+* Improve recognition accuracy
+* Add real-time attendance tracking
+* Generate attendance reports
+* Add admin dashboard
+* Deploy as a cloud-based system
+
+## Disclaimer
+
+This project is developed for **educational purposes** to explore computer vision, web development, and automated attendance systems.
