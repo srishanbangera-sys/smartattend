@@ -26,7 +26,7 @@ const apiCall = async (endpoint: string, options: RequestInit = {}) => {
 export const userAPI = {
   // Get all users for a college
   getUsers: (collegeId: string) =>
-    apiCall(`/users?collegeId=${collegeId}`),
+    apiCall(`/users?collegeId=${encodeURIComponent(collegeId)}`),
 
   // Create a new user
   createUser: (userData: any) =>
@@ -78,7 +78,7 @@ export const collegeAPI = {
 export const departmentAPI = {
   // Get departments for a college
   getDepartments: (collegeId: string) =>
-    apiCall(`/departments?collegeId=${collegeId}`),
+    apiCall(`/departments?collegeId=${encodeURIComponent(collegeId)}`),
 
   // Create department
   createDepartment: (departmentData: any) =>
@@ -105,7 +105,7 @@ export const departmentAPI = {
 export const subjectAPI = {
   // Get subjects for a department
   getSubjects: (departmentId: string) =>
-    apiCall(`/subjects?departmentId=${departmentId}`),
+    apiCall(`/subjects?departmentId=${encodeURIComponent(departmentId)}`),
 
   // Create subject
   createSubject: (subjectData: any) =>
